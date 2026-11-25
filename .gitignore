@@ -1,0 +1,7 @@
+build/
+*.o
+*.obj
+*.log
+*.dll
+*.exe
+tickrate.txt
