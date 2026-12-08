@@ -22,12 +22,14 @@ else()
   set(JSONCPP_LIB jsoncpp)
 endif()
 
-set(MINHOOK_SRC
-  minhook/buffer.c
-  minhook/hook.c
-  minhook/trampoline.c
-  minhook/hde/hde64.c
+include(FetchContent)
+
+FetchContent_Declare(
+  minhook
+  GIT_REPOSITORY https://github.com/TsudaKageyu/minhook.git
+  GIT_TAG v1.3.4
 )
+FetchContent_MakeAvailable(minhook)
 
 set(CORE_SRC
   src/vn/log.cpp
@@ -38,16 +40,15 @@ set(CORE_SRC
 )
 
 add_library(tickchanger SHARED
-  ${MINHOOK_SRC}
   ${CORE_SRC}
   src/vn/dllmain.cpp
   src/vn/main.cpp
   src/vn/patch_client.cpp
   src/vn/interp_hook.cpp
 )
-target_include_directories(tickchanger PRIVATE src/vn minhook)
+target_include_directories(tickchanger PRIVATE src/vn)
 target_compile_definitions(tickchanger PRIVATE WIN32_LEAN_AND_MEAN NOMINMAX $<$<BOOL:${MSVC}>:_CRT_SECURE_NO_WARNINGS>)
-target_link_libraries(tickchanger PRIVATE user32 shell32 ${JSONCPP_LIB})
+target_link_libraries(tickchanger PRIVATE user32 shell32 minhook ${JSONCPP_LIB})
 set_target_properties(tickchanger PROPERTIES PREFIX "")
 
 add_library(cs2_tickchanger SHARED

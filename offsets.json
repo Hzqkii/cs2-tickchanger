@@ -8,7 +8,7 @@
     "dt": "0x1AC7EE4",
     "neg_dt": "0x1AD2D60",
     "base_hz": "0x1AC7F14",
-    "frame_dt": "0x10CCAD6",
+    "frame_dt": "0x10CCBC6",
     "atk_timing": "0x93BDC9",
     "drop_interp": "0xB103F0",
     "drop_interp_ret": "0xAF94A5",
@@ -103,7 +103,7 @@
       "0xB15008",
       "0xBE9E0B",
       "0xBEA151",
-      "0x10D1F78"
+      "0x10D2068"
     ]
   },
   "server": {
@@ -175,17 +175,17 @@
     ]
   },
   "engine": {
-    "main_dt_imm": "0x225EAD",
-    "alt_dt_imm": "0x225E7E",
-    "denom_init": "0x224C56",
-    "main_dt": "0x620A78",
-    "ded_dt": "0x620B38",
-    "filter_hz": "0x620BC0",
-    "fps_slot": "0x620C34",
+    "main_dt_imm": "0x225F0D",
+    "alt_dt_imm": "0x225EDE",
+    "denom_init": "0x224CB6",
+    "main_dt": "0x620B18",
+    "ded_dt": "0x620BD8",
+    "filter_hz": "0x620C60",
+    "fps_slot": "0x620CD4",
     "srv_info_dt": "0xA6C0F",
     "tv_dt_a": "0x12B65E",
     "tv_dt_b": "0x12B671",
-    "margin_win": "0x620BE0",
+    "margin_win": "0x620C80",
     "pkt_margin_var": "0x7308E0",
     "clk_margin_var": "0x730840",
     "pkt_margin_flags": "0x48A7",
